@@ -6,7 +6,7 @@
 
 **Weave your research memory together through the claims, evidence, and citations you have read.**
 
-[![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -288,4 +288,4 @@ Chinese overview: [`README.zh.md`](README.zh.md).
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Original project material is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE), a source-available license rather than standard MIT. The root license covers only original project material for which the project copyright holder owns or controls the relicensing rights. Third-party software, dependencies, vendor code, media, logos, datasets, papers, imported materials and user content retain their own rights and licenses; they are not relicensed by this notice. Previously licensed copies retain their Apache-2.0 terms. See [license scope](LICENSE-SCOPE.md).

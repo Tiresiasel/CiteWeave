@@ -6,6 +6,7 @@ authors = [
     {name = "Yinji Zhou"}
 ]
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.9"
 dependencies = [
     "nltk>=3.9.1",

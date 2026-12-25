@@ -10,7 +10,7 @@
 
 CiteWeave 是一个面向文献研究的本地 kernel：负责 PDF 解析、引文分析、图谱构建、向量索引、查询路由和证据综合。Agent、OpenClaw 或 CLI 提供操作入口；研究数据结构由 CiteWeave 维护。
 
-[![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -249,4 +249,4 @@ PRIVACY_AUDIT_OK
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+项目原创材料采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)，属于源码可用许可，并非标准 MIT 开源许可。根目录许可仅适用于项目权利人拥有或获授权重新许可的原创材料。第三方代码、依赖、素材、商标、数据集、论文、导入材料与用户内容保留各自权利和许可，不因本次变更而重新授权。 此前按 Apache-2.0 许可发布的副本仍保有原授权。 详见[许可范围](LICENSE-SCOPE.md)。
